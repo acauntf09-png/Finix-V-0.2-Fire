@@ -1,0 +1,6 @@
+colorama
+requests
+opencv-python
+psutil
+qrcode[pil]
+edge-tts
